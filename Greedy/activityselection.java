@@ -6,7 +6,7 @@ public class activityselection {
         int end[]= {2,4,6,7,9,9};
 
         int maxAct=0;
-        ArrayList<Integer> ans= new ArrayList<>();
+        ArrayList<Integer> ans= new ArrayList<>(); 
         
         maxAct=1;
         ans.add(0);
